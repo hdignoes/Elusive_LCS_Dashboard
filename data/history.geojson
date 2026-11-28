@@ -603630,11 +603630,61 @@
         "NO2": null,
         "O3": null,
         "CO2": null,
-        "PM2_5": 2.49,
-        "PM1": 2.333,
-        "PM10": 3.993,
+        "PM2_5": 2.316,
+        "PM1": 2.166,
+        "PM10": 3.616,
         "T": 12.0,
-        "RH": 63.5,
+        "RH": 63.62,
+        "AQHI": 2.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.146102,
+          49.272833
+        ]
+      },
+      "properties": {
+        "timestamp": "2026-11-28T20:30:00+00:00",
+        "coord_source": "previous",
+        "CO": null,
+        "NO": null,
+        "NO2": null,
+        "O3": null,
+        "CO2": null,
+        "PM2_5": 2.468,
+        "PM1": 2.302,
+        "PM10": 4.386,
+        "T": 12.02,
+        "RH": 64.02,
+        "AQHI": 2.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.146102,
+          49.272833
+        ]
+      },
+      "properties": {
+        "timestamp": "2026-11-28T20:35:00+00:00",
+        "coord_source": "previous",
+        "CO": null,
+        "NO": null,
+        "NO2": null,
+        "O3": null,
+        "CO2": null,
+        "PM2_5": 2.47,
+        "PM1": 2.306,
+        "PM10": 4.13,
+        "T": 12.1,
+        "RH": 64.0,
         "AQHI": 2.0
       }
     }
