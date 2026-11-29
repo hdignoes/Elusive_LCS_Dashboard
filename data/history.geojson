@@ -607137,6 +607137,106 @@
         "RH": 79.88,
         "AQHI": 2.0
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.146102,
+          49.272833
+        ]
+      },
+      "properties": {
+        "timestamp": "2026-11-29T08:10:00+00:00",
+        "coord_source": "previous",
+        "CO": 0.315,
+        "NO": 20.751,
+        "NO2": 14.11,
+        "O3": 7.73,
+        "CO2": 474.129,
+        "PM2_5": 1.774,
+        "PM1": 1.446,
+        "PM10": 8.536,
+        "T": 7.6,
+        "RH": 79.66,
+        "AQHI": 2.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.146102,
+          49.272833
+        ]
+      },
+      "properties": {
+        "timestamp": "2026-11-29T08:15:00+00:00",
+        "coord_source": "previous",
+        "CO": 0.301,
+        "NO": 15.68,
+        "NO2": 14.173,
+        "O3": 6.957,
+        "CO2": 470.872,
+        "PM2_5": 0.858,
+        "PM1": 0.668,
+        "PM10": 4.576,
+        "T": 7.6,
+        "RH": 79.12,
+        "AQHI": 2.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.146102,
+          49.272833
+        ]
+      },
+      "properties": {
+        "timestamp": "2026-11-29T08:20:00+00:00",
+        "coord_source": "previous",
+        "CO": 0.309,
+        "NO": 16.228,
+        "NO2": 14.089,
+        "O3": 7.716,
+        "CO2": 472.375,
+        "PM2_5": 1.5,
+        "PM1": 1.334,
+        "PM10": 5.666,
+        "T": 7.6,
+        "RH": 79.48,
+        "AQHI": 2.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.146102,
+          49.272833
+        ]
+      },
+      "properties": {
+        "timestamp": "2026-11-29T08:25:00+00:00",
+        "coord_source": "previous",
+        "CO": 0.319,
+        "NO": 23.102,
+        "NO2": 14.037,
+        "O3": 8.137,
+        "CO2": 478.876,
+        "PM2_5": 2.005,
+        "PM1": 1.835,
+        "PM10": 3.75,
+        "T": 7.6,
+        "RH": 79.85,
+        "AQHI": 2.0
+      }
     }
   ]
 }
