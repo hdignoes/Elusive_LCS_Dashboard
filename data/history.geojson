@@ -613355,11 +613355,86 @@
         "NO2": null,
         "O3": null,
         "CO2": null,
-        "PM2_5": 1.81,
-        "PM1": 1.46,
-        "PM10": 6.24,
+        "PM2_5": 1.92,
+        "PM1": 1.486,
+        "PM10": 6.244,
+        "T": 9.42,
+        "RH": 80.08,
+        "AQHI": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.146102,
+          49.272833
+        ]
+      },
+      "properties": {
+        "timestamp": "2026-12-02T01:30:00+00:00",
+        "coord_source": "previous",
+        "CO": null,
+        "NO": null,
+        "NO2": null,
+        "O3": null,
+        "CO2": null,
+        "PM2_5": 3.096,
+        "PM1": 2.618,
+        "PM10": 11.132,
+        "T": 9.44,
+        "RH": 80.32,
+        "AQHI": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.146102,
+          49.272833
+        ]
+      },
+      "properties": {
+        "timestamp": "2026-12-02T01:35:00+00:00",
+        "coord_source": "previous",
+        "CO": null,
+        "NO": null,
+        "NO2": null,
+        "O3": null,
+        "CO2": null,
+        "PM2_5": 6.784,
+        "PM1": 6.334,
+        "PM10": 12.87,
+        "T": 9.44,
+        "RH": 80.92,
+        "AQHI": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.146102,
+          49.272833
+        ]
+      },
+      "properties": {
+        "timestamp": "2026-12-02T01:40:00+00:00",
+        "coord_source": "previous",
+        "CO": null,
+        "NO": null,
+        "NO2": null,
+        "O3": null,
+        "CO2": null,
+        "PM2_5": 6.895,
+        "PM1": 6.445,
+        "PM10": 9.65,
         "T": 9.4,
-        "RH": 80.0,
+        "RH": 81.2,
         "AQHI": null
       }
     }
