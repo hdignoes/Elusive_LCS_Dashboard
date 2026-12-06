@@ -224,6 +224,7 @@ const CONFIG = {
     AQHI: {
       label: "AQHI",
       unit: "",
+      integer: true,
       group: "Air pollutants",
       note: "AQHI-style colours provide context for this experiment, not a health-risk rating.",
       breaks: [
