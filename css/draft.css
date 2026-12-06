@@ -1,7 +1,7 @@
 /* SV Elusive — minimal redesign */
 
 :root {
-  --bg:     #f6f5f1;
+  --bg:     #ffffff;
   --text:   #1b1b19;
   --ink:    #1b1b19;   /* chart renderer */
   --muted:  #6b6960;   /* chart renderer */
